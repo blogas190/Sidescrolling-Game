@@ -11,4 +11,4 @@ What I learnt from this project:
 2. How to integrate new mechanics with proper structure
 3. How to merge new mechanics with an existing codebase
 
-<img width="1125" height="285" alt="image" src="https://github.com/user-attachments/assets/bd918995-f540-4212-ac62-6cfcddb39a78" />
+<img width="897" height="565" alt="image" src="https://github.com/user-attachments/assets/05b9ac20-9386-49e0-9a14-010ad009574d" />
